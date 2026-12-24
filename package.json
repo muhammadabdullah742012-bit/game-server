@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.17.0"},"description":"Battle Royale / Clash Squad online server - matchmaking, room codes, chat, Top 100 leaderboard","engines":{"node":">=18"},"main":"server.js","name":"cod-real-game-server","scripts":{"start":"node server.js"},"version":"1.0.0"}
